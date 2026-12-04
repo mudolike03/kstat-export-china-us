@@ -26,7 +26,7 @@ pip install -r requirements.txt
 jupyter nbconvert --to notebook --execute final_analysis.ipynb --output final_analysis.ipynb
 ```
 
-확인한 환경: ① Python 3.13, pandas 3.0, matplotlib 3.11 (SUIT) ② Colab과 비슷한 pandas 2.2.3, matplotlib 3.9.2, 한글 글꼴 없는 환경(SUIT 자동 등록). 두 환경 모두 오류·경고 없이 같은 숫자가 나왔고, 실행 시간은 1분 이내입니다.
+확인한 환경: ① Python 3.13, pandas 3.0, matplotlib 3.11 (SUIT) ② Colab과 비슷한 pandas 2.2.3, matplotlib 3.9.2, 한글 글꼴 없는 환경(SUIT 자동 등록). ③ 실제 Google Colab 기본 런타임(2026-12-04, 모두 실행). 세 환경 모두 오류 없이 같은 숫자가 나왔고, 실행 시간은 1분 이내입니다.
 
 ## 3. 폴더 구조
 
@@ -36,7 +36,7 @@ data/raw/                       원자료 (받은 그대로)
   kstat_export_CN_US_HS_2018-2026.csv       본 분석 360행 × 9열
   kstat_extra_HK_MTI_2018-2025.csv          보완 점검용 40행 × 9열
   HOW_TO_DOWNLOAD.md            K-stat에서 같은 자료를 다시 받는 방법
-data/processed/                 분석용 데이터 (노트북 1절이 만듦)
+data/processed/                 분석용 데이터 (노트북 코드 셀 [2]가 만듦)
   analysis_table.csv            국가 × 연도 16행 × 11열
   analysis_table_ytd_1-9.csv      1~9월 누계 4행 × 11열
 output/                         결과 표·그림·숫자 대조표 (노트북이 만듦)
@@ -50,8 +50,8 @@ docs/AI_LOG.md                  AI 검증 일지
 |---|---|---|---|
 | 한국무역협회 K-stat 무역통계 (원자료: 관세청 통관) | 국내통계 › 한국무역 › 국가 수출입 › 품목별. 국가 CN·US, 품목 HSK 2·4단위, 2018~2025년 각 12월 누계 + 2025·2026년 9월 누계, 단위 US$ | 2026-11-09 | `data/raw/kstat_export_CN_US_HS_2018-2026.csv` (MD5 `c265bea6033b17f9cb6375fe896da101`) |
 | 같은 화면, 추가 조회 | 국가 HK(홍콩) HSK 4단위 2018~2025년 / 국가 CN·US MTI 3단위 2018·2022·2025년 / CN·US HSK 6단위 847330·381800 2025년 | 2026-12-04 | `data/raw/kstat_extra_HK_MTI_2018-2025.csv` (MD5 `f1ab9138795185ec54a4c8b063636f84`) |
-| 산업통상부 「2025년 연간 및 12월 수출입 동향」 | 지역별·품목별 수출 (보도 2026-01-01) | 2026-12-04 | 노트북 8절에 수치를 옮겨 적음 |
-| 산업통상부 「2026년 9월 수출입 동향」 | 지역별 1.1~9.25 누계 (보도 2026-10-01) | 2026-12-04 | 노트북 8절에 수치를 옮겨 적음 |
+| 산업통상부 「2025년 연간 및 12월 수출입 동향」 | 지역별·품목별 수출 (보도 2026-01-01) | 2026-12-04 | 노트북 코드 셀 [11]에 수치를 옮겨 적음 |
+| 산업통상부 「2026년 9월 수출입 동향」 | 지역별 1.1~9.25 누계 (보도 2026-10-01) | 2026-12-04 | 노트북 코드 셀 [11]에 수치를 옮겨 적음 |
 
 K-stat 자료는 로그인 후 조회할 수 있고 이용약관상 재배포 범위가 분명하지 않아, 학습·검증 목적으로만 올리고 받는 방법을 `data/raw/HOW_TO_DOWNLOAD.md`에 따로 적었습니다.
 
